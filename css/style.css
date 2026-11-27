@@ -1,0 +1,8 @@
+body { font-family: sans-serif; text-align: center;}
+button { font-size: 20px; padding: 10px 16px; margin: 4px; }
+#result { font-size: 40px; font-weight: bold; }
+#player { font-size: 40px; font-weight: bold; }
+#computer { font-size: 40px; font-weight: bold; }
+.win { color: crimson;}
+.lose { color: royalblue;}
+.draw { color: gray;}
